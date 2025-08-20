@@ -1,0 +1,61 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #cce7e8;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.info {
+  font-size: 1.2em;
+  margin: 20px;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.hole {
+  width: 120px;
+  height: 120px;
+  background-color: #8B4513;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+}
+
+.mole {
+  width: 80px;
+  height: 80px;
+  background: url('https://i.imgur.com/7yUvePI.png') center/cover;
+  position: absolute;
+  bottom: -80px;
+  left: 20px;
+  transition: bottom 0.2s;
+  cursor: pointer;
+}
+
+.mole.show {
+  bottom: 10px;
+}
+
+button {
+  margin-top: 30px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #009688;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #00796B;
+}
